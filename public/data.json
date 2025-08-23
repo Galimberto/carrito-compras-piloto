@@ -1,0 +1,142 @@
+[
+  {
+    "id":1,
+    "name": "soporte",
+    "precio": 10,
+    "img" : "./img/acce1.webp",
+    "cantidad": 1
+  },
+  {
+    "id":2,
+    "name": "pack-botellas",
+    "precio": 70,
+    "img" : "./img/acce2.webp",
+    "cantidad": 1
+  },
+  {
+    "id":3,
+    "name": "soporte2",
+    "precio": 5,
+    "img" : "./img/acce3.webp",
+    "cantidad": 1
+  },
+  {
+    "id":4,
+    "name": "botella-termica",
+    "precio": 6,
+    "img" : "./img/acce4.webp",
+    "cantidad": 1
+  },
+  {
+    "id":5,
+    "name": "camara",
+    "precio": 4,
+    "img" : "./img/camara.webp",
+    "cantidad": 1
+  },
+  {
+    "id":6,
+    "name": "cubierta1",
+    "precio": 7,
+    "img" : "./img/cubierta1.webp",
+    "cantidad": 1
+  },
+  {
+    "id":7,
+    "name": "cubierta2",
+    "precio": 7,
+    "img" : "./img/cubierta2.webp",
+    "cantidad": 1
+  },
+  {
+    "id":8,
+    "name": "cubierta3",
+    "precio": 7,
+    "img" : "./img/cubierta3.webp",
+    "cantidad": 1
+  },
+  {
+    "id":9,
+    "name": "cubierta4",
+    "precio": 7,
+    "img" : "./img/cubierta4.webp",
+    "cantidad": 1
+  },
+  {
+    "id":10,
+    "name": "inflador",
+    "precio": 11,
+    "img" : "./img/infla.webp",
+    "cantidad": 1
+  },
+  {
+    "id":11,
+    "name": "luz-delantera",
+    "precio": 6,
+    "img" : "./img/luz.webp",
+    "cantidad": 1
+  },
+  {
+    "id":12,
+    "name": "kit-luz",
+    "precio": 12,
+    "img" : "./img/luz4.webp",
+    "cantidad": 1
+  },
+  {
+    "id":13,
+    "name": "pedal",
+    "precio": 12,
+    "img" : "./img/pedal.webp",
+    "cantidad": 1
+  },
+  {
+    "id":14,
+    "name": "pedal3",
+    "precio": 12,
+    "img" : "./img/pedal3.webp",
+    "cantidad": 1
+  },
+  {
+    "id":15,
+    "name": "pedal4",
+    "precio": 12,
+    "img" : "./img/pedal4.webp",
+    "cantidad": 1
+  },
+  {
+    "id":16,
+    "name": "pedal7",
+    "precio": 12,
+    "img" : "./img/pedal7.webp",
+    "cantidad": 1
+  },
+  {
+    "id":17,
+    "name": "puño",
+    "precio": 5,
+    "img" : "./img/punos-manoplas.webp",
+    "cantidad": 1
+  },
+  {
+    "id":18,
+    "name": "puño2",
+    "precio": 4,
+    "img" : "./img/punos.webp",
+    "cantidad": 1
+  },
+  {
+    "id":19,
+    "name": "timbre",
+    "precio": 3,
+    "img" : "./img/timbre1.webp",
+    "cantidad": 1
+  },
+  {
+    "id":20,
+    "name": "corneta",
+    "precio": 5,
+    "img" : "./img/timbre2.webp",
+    "cantidad": 1
+  }
+]
