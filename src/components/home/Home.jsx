@@ -1,6 +1,6 @@
-
+import Banner from "../Banner/Banner"
 export const Home = () => {
   return (
-    <h1>Soy Home</h1>
+    <Banner />  
   )
 }
