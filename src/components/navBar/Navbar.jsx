@@ -1,12 +1,16 @@
-import React from 'react'
+import { Link } from 'react-router-dom'
 import './Navbar.css'
 
 const Navbar = () => {
   return (
     <div className='nav-container'>
       <nav className='navbar'>
-        <img className='navbar-logo' src="./logo.svg" alt="logo" />
-        <h2 className='navbar-cart'>🛒</h2>
+        <Link to='/'>
+          <img className='navbar-logo' src="./logo.svg" alt="logo" />
+        </Link>
+        <Link to='/cart'>
+          <h2 className='navbar-cart'>🛒</h2>
+        </Link>
       </nav>
     </div>
   )

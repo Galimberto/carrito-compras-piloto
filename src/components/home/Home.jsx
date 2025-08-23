@@ -7,6 +7,7 @@ export const Home = () => {
     <>
       <Navbar />
       <Banner /> 
+      <h2 className="subTitle">Catalogo de Productos:</h2>
       <div className="product-card-container">
         <Products /> 
       </div>
