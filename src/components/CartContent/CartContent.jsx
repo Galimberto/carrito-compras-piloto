@@ -1,5 +1,6 @@
 import Navbar from "../navBar/Navbar";
 import CartElements from "./CartElements";
+import CartTotal from "./CartTotal";
 import './CartContent.css'
 
 const CartContent = () => {
@@ -7,6 +8,7 @@ const CartContent = () => {
   <>
     <Navbar />
     <CartElements />
+    <CartTotal />
   </>
   );
 };

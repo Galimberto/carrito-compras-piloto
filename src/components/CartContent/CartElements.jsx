@@ -1,8 +1,18 @@
-import { useContext, useState, useEffect } from "react"
+import { useContext } from "react"
 import { Context } from "../../Context/Context"
 
 const CartElements = () => {
-  const {cart} = useContext(Context)
+  const {cart, setCart} = useContext(Context)
+
+  const deleteProducts = (id) => {
+    const foundId = cart.find((element)=> element.id === id)
+    
+    const newCart = cart.filter((element) => {
+      return element !== foundId
+    })
+
+    setCart(newCart)
+  }
 
   return cart.map((product) => {
     return (
@@ -10,6 +20,7 @@ const CartElements = () => {
         <img src={product.img} alt="product-card" />
         <h3>{product.name}</h3>
         <h4>$ {product.precio}</h4>
+        <h2 className="cart-delete-product" onClick={() => deleteProducts(product.id) } title="Eliminar del carrito">🗑</h2>
       </div>
     );
   })
