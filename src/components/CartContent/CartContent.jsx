@@ -1,10 +1,12 @@
 import Navbar from "../navBar/Navbar";
+import CartElements from "./CartElements";
+import './CartContent.css'
 
 const CartContent = () => {
   return (
   <>
-    <Navbar></Navbar>
-    <p>Pagina del carrito</p>
+    <Navbar />
+    <CartElements />
   </>
   );
 };
