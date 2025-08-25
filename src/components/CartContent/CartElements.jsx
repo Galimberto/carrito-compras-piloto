@@ -1,5 +1,6 @@
 import { useContext } from "react"
 import { Context } from "../../Context/Context"
+import CartItemCounter from "./CartItemCounter";
 
 const CartElements = () => {
   const {cart, setCart} = useContext(Context)
@@ -19,7 +20,8 @@ const CartElements = () => {
       <div className="product-card-container" key={product.id}>
         <img src={product.img} alt="product-card" />
         <h3>{product.name}</h3>
-        <h4>$ {product.precio}</h4>
+        <CartItemCounter product={product} />
+        <h4>$ {product.precio * product.cantidad}</h4>
         <h2 className="cart-delete-product" onClick={() => deleteProducts(product.id) } title="Eliminar del carrito">🗑</h2>
       </div>
     );

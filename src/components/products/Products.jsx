@@ -4,7 +4,7 @@ import './Products.css'
 
 const Products = () => {
   const [products, setProducts] = useState([])
-  const {cart, setCart} = useContext(Context)
+  const { buyProducts} = useContext(Context)
 
   useEffect(() => {
     fetch("data.json")
@@ -12,9 +12,7 @@ const Products = () => {
     .then((data) => setProducts(data)) 
   }, [])
 
-  const buyProducts = (product) => {
-    setCart([...cart, product])
-  }
+ 
   
   return products.map((product)=>{
     return(
@@ -23,7 +21,6 @@ const Products = () => {
         <h3>{product.name}</h3>
         <h4>$ {product.precio}</h4>
         <button onClick={() => buyProducts(product)}>buy</button>
-
       </div>
     )
   })
